@@ -1,8 +1,8 @@
-const Box = () => {
+const Box = ({ value, className, onClick }) => {
   return (
-    <div className="flex border border-b-amber-950 w-20 h-20 justify-center">
-     
-    </div>
+    <button type="button" className={className} onClick={onClick}>
+      {value !== 0 ? value : ""}
+    </button>
   );
 };
 
